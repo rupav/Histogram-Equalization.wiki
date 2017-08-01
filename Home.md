@@ -15,7 +15,7 @@ _**## Projecting transformed histogram into the original image!**_
 ![GHE transformed Image](https://github.com/rupav/Image-Histogram-Equalizaion/blob/master/transformed_image.png)
 ### See the difference... Better contrast than oiginal!
 
-**_**## Conclusion**_**
+**# Conclusion!**
 
 ![Result](https://github.com/rupav/Image-Histogram-Equalizaion/blob/master/Final%20Analysis.png)
 
